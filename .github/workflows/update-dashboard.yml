@@ -1,0 +1,50 @@
+name: Update Repos Dashboard
+
+on:
+  schedule:
+    - cron: '0 0 * * 1'   # Every Monday
+  workflow_dispatch:       # Manual trigger
+  push:
+    branches: [main, master]
+    paths-ignore:
+      - 'README.md'
+      - 'data/dashboard.json'
+
+concurrency:
+  group: "update-dashboard"
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate dashboard
+        env:
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add this secret to include private repos (name + purpose only) & update profile README
+          PERSONAL_ACCESS_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+        run: python scripts/update_dashboard.py
+
+      - name: Commit and push
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add README.md data/dashboard.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-update dashboard [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push
+          fi

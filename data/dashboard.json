@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Hathanhlong2002",
-  "updated_at": "2026-11-27T10:24:08Z",
+  "updated_at": "2026-11-30T06:33:46Z",
   "profile": {
     "login": "Hathanhlong2002",
     "name": "Long",
@@ -18,6 +18,20 @@
     "html_url": "https://github.com/Hathanhlong2002"
   },
   "public_repos": [
+    {
+      "name": "github-repos-dashboard",
+      "html_url": "https://github.com/Hathanhlong2002/github-repos-dashboard",
+      "description": "Automated overview & manager for all personal GitHub repositories. Helps the owner and visitors quickly understand projects, statuses, and purposes after long absences.",
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-11-27T10:59:27Z",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "private": false,
+      "is_template": false,
+      "category": "Web / Frontend"
+    },
     {
       "name": "github-repos-dashboard-Fork",
       "html_url": "https://github.com/Hathanhlong2002/github-repos-dashboard-Fork",
@@ -45,20 +59,6 @@
       "private": false,
       "is_template": false,
       "category": "Unity / Game"
-    },
-    {
-      "name": "github-repos-dashboard",
-      "html_url": "https://github.com/Hathanhlong2002/github-repos-dashboard",
-      "description": "Automated overview & manager for all personal GitHub repositories. Helps the owner and visitors quickly understand projects, statuses, and purposes after long absences.",
-      "language": "HTML",
-      "topics": [],
-      "updated_at": "2026-11-10T04:50:05Z",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "private": false,
-      "is_template": false,
-      "category": "Web / Frontend"
     },
     {
       "name": "Hathanhlong2002",
@@ -145,9 +145,9 @@
       "category": "Other"
     },
     {
-      "name": "UniTask",
-      "html_url": "https://github.com/Hathanhlong2002/UniTask",
-      "description": "Provides an efficient allocation free async/await integration for Unity.",
+      "name": "unity-mcp",
+      "html_url": "https://github.com/Hathanhlong2002/unity-mcp",
+      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
       "language": null,
       "topics": [],
       "updated_at": "2026-09-12T11:04:07Z",
@@ -173,9 +173,9 @@
       "category": "Unity / Game"
     },
     {
-      "name": "unity-mcp",
-      "html_url": "https://github.com/Hathanhlong2002/unity-mcp",
-      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+      "name": "UniTask",
+      "html_url": "https://github.com/Hathanhlong2002/UniTask",
+      "description": "Provides an efficient allocation free async/await integration for Unity.",
       "language": null,
       "topics": [],
       "updated_at": "2026-09-12T11:04:07Z",
